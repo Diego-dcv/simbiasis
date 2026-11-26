@@ -25,6 +25,7 @@ Cada capítulo es un fichero independiente, con sus notas al final y enlaces al 
 Cada capítulo empieza con un resumen breve en inglés. Es una ayuda de lectura añadida en noviembre de 2026 y no forma parte del ensayo original.
 
 ### Índice
+- [Nota de noviembre de 2026](ensayo/00-nota-de-noviembre-2026.md)
 - [Nota preliminar](ensayo/00-nota-preliminar.md)
 - [Prólogo — Un jueves cualquiera](ensayo/00-prologo.md)
 
@@ -96,6 +97,7 @@ The essay reads the present moment against earlier technological revolutions, re
 ### Contents
 
 The full text is available in Spanish only for now. Each chapter opens with a short English summary; these summaries are a reading aid added in November 2026 and are not part of the original essay. Chapter titles are translated here for orientation.
+- [November 2026 note](ensayo/00-nota-de-noviembre-2026.md)
 - [Preliminary note](ensayo/00-nota-preliminar.md)
 - [Prologue — An ordinary Thursday](ensayo/00-prologo.md)
 

@@ -20,4 +20,4 @@ La dirección argumental, el juicio crítico y la responsabilidad final correspo
 
 ---
 
-[Índice](../README.md) · [Prólogo →](00-prologo.md)
+[← Nota de noviembre de 2026](00-nota-de-noviembre-2026.md) · [Índice](../README.md) · [Prólogo →](00-prologo.md)
