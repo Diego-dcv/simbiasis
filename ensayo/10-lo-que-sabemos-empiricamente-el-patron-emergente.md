@@ -2,6 +2,8 @@
 
 # Capítulo 10 — Lo que sabemos empíricamente: el patrón emergente
 
+> **English summary.** *A review of the available evidence in four domains: customer service and knowledge work, medicine, programming, and architecture and design. Most existing studies were not designed to measure collaboration, so the picture is partial. The pattern they suggest is that collaboration adds value when the practitioner already has judgement in the domain, and that introducing AI tools before that judgement exists produces automation bias. The sequence matters: judgement first, then the tool.*
+
 El capítulo anterior formuló la hipótesis central como pregunta científica. Este capítulo examina la evidencia disponible con la honestidad que esa formulación exige: ni más optimista de lo que los datos sostienen ni más pesimista de lo que la ausencia de investigación sistemática justifica. Lo que sabemos es fragmentario. Lo que sugiere es consistente. La distancia entre ambas afirmaciones es exactamente el espacio donde la investigación que este ensayo propone tiene su razón de ser.
 
 ## El problema de medir lo que no se ha buscado
@@ -12,7 +14,7 @@ Esto tiene una consecuencia metodológica importante: la ausencia de evidencia s
 
 ## La evidencia en atención al cliente y trabajo de conocimiento
 
-El estudio de Brynjolfsson, Li y Raymond sobre trabajadores de atención al cliente que usaron un asistente de IA basado en modelos de lenguaje es el más riguroso metodológicamente de los disponibles, porque fue diseñado como experimento controlado con grupo de tratamiento y grupo de control (Ver Nota xxviii)—mejora de productividad del 14% en media, con ganancias mayores para trabajadores menos experimentados— son los más citados. Pero el dato más relevante para la hipótesis de este ensayo está en la heterogeneidad de los resultados.
+El estudio de Brynjolfsson, Li y Raymond sobre trabajadores de atención al cliente que usaron un asistente de IA basado en modelos de lenguaje es el más riguroso metodológicamente de los disponibles, porque fue diseñado como experimento controlado con grupo de tratamiento y grupo de control (Ver Nota xxviii). Sus resultados principales —mejora de productividad del 14% en media, con ganancias mayores para trabajadores menos experimentados— son los más citados. Pero el dato más relevante para la hipótesis de este ensayo está en la heterogeneidad de los resultados.
 
 Los trabajadores más experimentados obtuvieron ganancias de productividad menores en media, pero produjeron en colaboración con la IA resultados cualitativos que ni ellos solos ni la IA sola alcanzaban: resolución de casos complejos con mayor satisfacción del cliente, identificación de patrones en las consultas que el sistema no había detectado, y adaptación del resultado del asistente a contextos culturales y relacionales que el modelo no podía calibrar sin esa mediación. Ese resultado no era el objeto principal del estudio y no se midió con la misma precisión que la productividad agregada. Pero es consistente con la hipótesis de que la zona de colaboración óptima se activa especialmente cuando la experiencia humana previa es suficiente para evaluar y dirigir el resultado del sistema<sup>[lxxiv](#nota-lxxiv)</sup>.
 
@@ -48,7 +50,7 @@ Hay además en arquitectura una dimensión de la contribución humana que ningú
 
 De los cuatro dominios examinados emerge un patrón que, aunque no ha sido formalizado como teoría unificada, tiene suficiente consistencia para formularse con precisión:
 
-La colaboración humano-IA genera valor diferencial positivo —resutado que supera al de cualquiera de las dos partes en aislamiento— cuando se cumplen simultáneamente tres condiciones. Primera: la tarea tiene suficiente complejidad técnica para que la capacidad de síntesis y velocidad de la IA aporte valor real. Segunda: la tarea tiene suficiente ambigüedad contextual para que el juicio humano sea irreemplazable en la evaluación y dirección del resultado. Tercera: el humano tiene experiencia previa suficiente en el dominio para ejercer ese juicio con criterio, lo que implica que la colaboración óptima requiere formación previa, no la sustituye.
+La colaboración humano-IA genera valor diferencial positivo —resultado que supera al de cualquiera de las dos partes en aislamiento— cuando se cumplen simultáneamente tres condiciones. Primera: la tarea tiene suficiente complejidad técnica para que la capacidad de síntesis y velocidad de la IA aporte valor real. Segunda: la tarea tiene suficiente ambigüedad contextual para que el juicio humano sea irreemplazable en la evaluación y dirección del resultado. Tercera: el humano tiene experiencia previa suficiente en el dominio para ejercer ese juicio con criterio, lo que implica que la colaboración óptima requiere formación previa, no la sustituye.
 
 Esa tercera condición es la más contraintuitiva y la más importante para el diseño de los sistemas formativos. Sugiere que **introducir herramientas de IA en la formación antes de que el estudiante haya desarrollado criterio propio en el dominio no solo no produce colaboración óptima —produce exactamente el sesgo de automatización que los estudios médicos y de programación documentan como degradación de competencia.** La secuencia importa: primero el juicio, luego la herramienta.
 

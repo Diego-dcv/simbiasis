@@ -2,6 +2,8 @@
 
 # Parte V — La paradoja como demostración
 
+> **English summary.** *The introduction to Part V presents the essay as an instance of what it argues: a text built through human–AI collaboration, with a traceable process. It names the paradox of asking an AI to help address the problem that AI poses, and argues that this illustrates the argument instead of undermining it. A single case illustrates but does not validate; validation needs many practitioners documenting their processes with shared protocols.*
+
 Hay una forma de argumento que se demuestra más eficazmente con la existencia que con la lógica. Este ensayo es de ese tipo. No solo argumenta que la colaboración humano-IA puede generar conocimiento que ninguna de las dos partes contenía antes —es un ejemplo de esa generación. No solo propone que la trazabilidad del proceso es condición de posibilidad de la autoría reconocible —su proceso es trazable. No solo afirma que la paradoja de pedir a la IA que ayude a resolver el problema que plantea la IA no invalida el argumento, sino que lo ilustra —esta misma frase es parte de esa ilustración.
 
 Nombrar eso explícitamente no es un recurso retórico. Es una decisión metodológica: si el ensayo pretende rigor científico sobre la cocreación, debe someterse a los mismos criterios de trazabilidad y verificabilidad que propone para otros.

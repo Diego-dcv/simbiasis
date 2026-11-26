@@ -2,6 +2,8 @@
 
 # Capítulo 3 — La geografía del daño
 
+> **English summary.** *The harm of a technological revolution is never evenly spread. The chapter maps it on three scales: geopolitical blocs, regions within each country, and economic profiles within each territory. The most protected profiles combine contextual judgement that cannot be formalised, moral or legal responsibility that cannot be delegated, and physical presence in changing environments. Because the harm has a structure, it can be anticipated, and responses need to be territorial, sector-specific and fast.*
+
 Las revoluciones tecnológicas no distribuyen su impacto de forma homogénea sobre el territorio y la sociedad. Nunca lo han hecho. La primera revolución industrial enriqueció Manchester y vació los campos ingleses. La electrificación y el automóvil construyeron Detroit y el Midwest industrial americano, y cincuenta años después los abandonaron. La globalización de los noventa creó el boom de las costas y aceleró la desindustrialización del interior en casi todos los países occidentales. En cada caso, la geografía del beneficio y la geografía del daño fueron distintas —y esa asimetría fue el combustible de los conflictos políticos que definieron cada era.
 
 La revolución actual no es una excepción. Pero su geografía del daño tiene una estructura más compleja que las anteriores, porque opera simultáneamente en tres escalas que se superponen sin coincidir: la escala geopolítica entre bloques, la escala nacional entre regiones, y la escala social entre perfiles económicos dentro de cada territorio.

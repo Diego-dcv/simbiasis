@@ -2,6 +2,8 @@
 
 # Capítulo 8 — La ausencia que señala el camino
 
+> **English summary.** *The five proposals share a limitation: they are defensive. What is missing is a constructive proposal that comes first, a scientific method of co-creation able to identify, measure and deliberately design the conditions in which human–AI collaboration works. Institutions can create the conditions for co-creation, but not the practice itself, which needs people with judgement of their own, settings that keep their agency active, and tools designed to extend their reach.*
+
 Las cinco propuestas del capítulo anterior son necesarias. Responden a daños reales, tienen precedentes históricos que avalan su viabilidad, y cumplen los criterios de especificidad operativa que el análisis de las revoluciones anteriores identificó como condición de efectividad. Pero comparten una característica que limita su alcance: son **defensivas**. Todas responden a un daño que ya se está produciendo o que se anticipa con suficiente certeza. Ninguna responde a la pregunta anterior y más profunda: no cómo proteger al humano del desplazamiento sino cómo construir activamente una práctica donde ese desplazamiento no sea el destino natural del proceso.
 
 Esa ausencia no es un descuido. Es el síntoma de un sesgo estructural en la forma en que el debate público sobre inteligencia artificial está planteado.

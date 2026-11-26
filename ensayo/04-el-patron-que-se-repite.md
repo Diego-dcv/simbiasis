@@ -2,6 +2,8 @@
 
 # Capítulo 4 — El patrón que se repite
 
+> **English summary.** *Five constants recur in every industrial transition: technology scales faster than institutions; capital captures all it can when there is no counterweight; harm and benefit fall in different places; destruction and creation of jobs are separated by a generation; and the responses that worked were specific, not systemic. The lesson for the present is that effective responses to AI will be the most precisely operationalised ones, not the most ambitious in their wording.*
+
 La historia de las revoluciones industriales no es una historia de progreso lineal. Es una historia de ciclos de disrupción y estabilización, de daño social intenso seguido —nunca de forma automática, siempre mediada por conflicto— de marcos institucionales que redistribuyen los beneficios de la nueva capacidad técnica. Conocer ese patrón no garantiza repetirlo en su versión más favorable. Pero ignorarlo garantiza repetirlo en su versión más costosa.
 
 Hay cinco constantes que se reproducen en cada transición industrial con una regularidad que merece tomarse en serio como estructura, no como coincidencia.

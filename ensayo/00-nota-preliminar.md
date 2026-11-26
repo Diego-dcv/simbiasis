@@ -2,6 +2,8 @@
 
 # Nota preliminar
 
+> **English summary.** *The essay was built in conversation between Diego_dcv and Claude, an AI system developed by Anthropic. The direction of the argument, the critical judgement and the final responsibility belong to the human author. It opens with a quotation from Louis Kahn on how schools began.*
+
 Este ensayo ha sido construido en conversación entre Diego\_dcv, humano, y Claude, sistema de inteligencia artificial desarrollado por Anthropic. Es fruto, pues, del diálogo mantenido entre ambas partes. El uso de la primera persona del plural no es un recurso retórico —es una declaración metodológica.
 
 La dirección argumental, el juicio crítico y la responsabilidad final corresponden al autor humano.

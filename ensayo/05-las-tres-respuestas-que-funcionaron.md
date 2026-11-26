@@ -2,6 +2,8 @@
 
 # Capítulo 5 — Las tres respuestas que funcionaron
 
+> **English summary.** *Three historical responses managed to spread the benefits of technological change widely enough to sustain social cohesion: late Victorian reformism, the New Deal, and the post-war 'Trente Glorieuses'. They came from different political traditions and are treated as sources of transferable mechanisms, not as models to copy. The chapter draws from them the features they share, among them being anchored in rights and not only in efficiency, and proposes these as a filter for today's proposals.*
+
 La historia de las revoluciones industriales no es solo una historia de daño. Es también una historia de respuestas que, en determinadas condiciones, lograron que los beneficios de la transformación tecnológica se distribuyeran con suficiente amplitud como para sostener la cohesión social y la legitimidad política del sistema. Tres de esas respuestas merecen atención específica —no como modelos que puedan copiarse sino como casos de los que pueden extraerse mecanismos transferibles.
 
 El criterio de selección no es ideológico. Los tres casos provienen de tradiciones políticas distintas y fueron impulsados por actores con motivaciones muy diferentes. Lo que los une es que funcionaron: produjeron cambios institucionales duraderos que alteraron la distribución del poder económico sin destruir la capacidad productiva que la tecnología había generado.

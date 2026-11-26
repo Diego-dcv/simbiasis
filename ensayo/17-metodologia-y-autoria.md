@@ -2,6 +2,8 @@
 
 # Metodología y autoría
 
+> **English summary.** *This section documents how the essay was made: in conversation between Diego_dcv and Claude, starting on 19 March 2026 from the fact-checking of that day's news. It describes what each party contributed and what neither held before the dialogue, explains the criteria used for the references, and presents the essay as a deliberate beginning whose hypotheses still need empirical validation.*
+
 ## Sobre el proceso de construcción de este ensayo
 
 Este ensayo no fue escrito. Fue construido en conversación.

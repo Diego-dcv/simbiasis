@@ -2,6 +2,8 @@
 
 # Capítulo 13 — El método en cuatro capas
 
+> **English summary.** *A method for producing good collaboration deliberately, organised in four layers that operate at once: a taxonomy of what each party contributes, measurement of differential value, identification of the thresholds at which collaboration degrades, and the design of interfaces that foster collaboration instead of delegation. It is presented as a practice that requires judgement, not a protocol to be applied mechanically.*
+
 Los dos capítulos anteriores han construido el argumento de por qué la colaboración óptima importa —la reposición como condición de robustez sistémica, la expansión como condición de posibilidad de algo genuinamente nuevo. Este capítulo propone cómo producirla deliberadamente. No como descripción de lo que ocurre cuando la colaboración funciona bien por azar, sino como metodología que puede aplicarse antes de que la investigación formal la haya validado completamente, porque su lógica interna es suficientemente sólida para justificar su práctica mientras esa validación se construye.
 
 El método se organiza en cuatro capas que no son secuenciales sino simultáneas: operan en paralelo y se refuerzan mutuamente. Separarlas analíticamente es un recurso de claridad expositiva, no una descripción de cómo funcionan en la práctica.

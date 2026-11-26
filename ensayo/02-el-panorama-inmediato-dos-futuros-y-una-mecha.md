@@ -2,6 +2,8 @@
 
 # Capítulo 2 — El panorama inmediato: dos futuros y una mecha
 
+> **English summary.** *Three structural tensions shape the near future: private credit as an announced bubble, the dependence of AI investment on cheap energy, and an unprecedented concentration of power in a handful of actors able to train frontier models. From them the chapter derives two scenarios, a stabilised deployment and a disruptive correction. In neither does the status quo survive; what is at stake is whether the change brings fairer distribution or deeper concentration.*
+
 El modelo de Pérez ofrece el marco histórico, pero los marcos históricos tienen el defecto de su virtud: explican bien lo que ya ocurrió y mal lo que está ocurriendo ahora. Para entender la textura concreta de ese marco en 2026, hay que descender a tres tensiones estructurales que, combinadas, configuran el horizonte a corto y medio plazo.
 
 ## La primera tensión: el crédito privado como burbuja anunciada
@@ -18,7 +20,7 @@ Toda la arquitectura de inversión en inteligencia artificial descansa sobre un 
 
 Los números son elocuentes. Los cinco mayores proveedores de computación en la nube —Microsoft, Google, Amazon, Meta y Oracle— tienen previsto gastar en conjunto más de 700.000 millones de dólares en infraestructura de inteligencia artificial durante 2026<sup>[xv](#nota-xv)</sup>. Un centro de datos de escala media consume entre 20 y 100 megavatios de electricidad de forma continua. Los sistemas de entrenamiento de modelos de gran escala consumen energía equivalente a ciudades de tamaño medio durante semanas. La Agencia Internacional de la Energía estima que el consumo eléctrico de los centros de datos globales podría duplicarse antes de 2030<sup>[xvi](#nota-xvi)</sup>.
 
-El conflicto con Irán ha hecho visible lo que hasta febrero de 2026 era una vulnerabilidad latente. El economista jefe de Goldman Sachs, Jan Hatzius, formuló la paradoja con precisión: "Mucha de la inversión en IA que vemos en Estados Unidos añade al PIB taiwanés, y añade al PIB coreano, pero no mucho al PIB estadounidense." Conviene matizar que Hatzius no afirmó que la IA no aporte valor económico, sino que —como ocurrió con la electrificación— el impacto en la productividad agregada tarda años en materializarse<sup>[xvii](#nota-xvii)</sup>. El resultado verificado es que la inversión en IA durante 2025 aportó "básicamente cero" al crecimiento del PIB estadounidense —un resultado que replica el patrón histórico que Paul David identificó para la electrificación (Ver Nota VII).
+El conflicto con Irán ha hecho visible lo que hasta febrero de 2026 era una vulnerabilidad latente. El economista jefe de Goldman Sachs, Jan Hatzius, formuló la paradoja con precisión: "Mucha de la inversión en IA que vemos en Estados Unidos añade al PIB taiwanés, y añade al PIB coreano, pero no mucho al PIB estadounidense." Conviene matizar que Hatzius no afirmó que la IA no aporte valor económico, sino que —como ocurrió con la electrificación— el impacto en la productividad agregada tarda años en materializarse<sup>[xvii](#nota-xvii)</sup>. El resultado verificado es que la inversión en IA durante 2025 aportó "básicamente cero" al crecimiento del PIB estadounidense —un resultado que replica el patrón histórico que Paul David identificó para la electrificación (Ver Nota viii).
 
 ## La tercera tensión: concentración de poder sin precedente
 

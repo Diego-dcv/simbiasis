@@ -2,6 +2,8 @@
 
 # Capítulo 15 — Lo que queda abierto
 
+> **English summary.** *An essay that argues for scientific rigour has to be honest about its own limits. The chapter sets out three questions without a sufficient answer, the first being whether the zone of optimal collaboration is stable. It also admits a structural limitation: the essay argues that symbiosis is preferable to substitution, but does not prove it for all actors in all conditions. It closes by defending the value of opening the debate in time.*
+
 Un ensayo que argumenta por el rigor científico como método tiene la obligación de ser honesto sobre sus propios límites. No como gesto de modestia retórica —sino porque identificar con precisión lo que no sabemos es la condición para que la investigación futura sepa dónde empezar.
 
 Lo que queda abierto no es un defecto del argumento. Es su continuación natural.

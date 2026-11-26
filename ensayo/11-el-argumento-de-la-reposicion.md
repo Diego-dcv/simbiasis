@@ -2,6 +2,8 @@
 
 # Capítulo 11 — El argumento de la reposición
 
+> **English summary.** *The replenishment argument concerns a slow harm that the usual metrics miss: the erosion of a society's capacity to produce people who know how to do what matters most. The chapter describes the mechanism and follows it in medicine and architecture. Preserving human judgement does not happen by default when tools make it dispensable in the short term; it has to be designed, at the cost of some short-term inefficiency.*
+
 Hay una forma de daño que las métricas habituales de impacto tecnológico no capturan y que por eso tiende a ignorarse hasta que es demasiado tarde para revertirlo. No es el desempleo inmediato ni la pérdida de ingresos a corto plazo —que son visibles, medibles y políticamente movilizadores. Es algo más lento y más profundo: la erosión progresiva de la capacidad de una sociedad para producir las personas que saben hacer lo que más importa.
 
 Ese proceso tiene un nombre técnico en teoría de sistemas: erosión de competencia base. Y sus ejemplos históricos son perturbadores precisamente porque el daño no se manifiesta en el momento en que se produce sino décadas después, cuando la última generación portadora del conocimiento erosionado se ha jubilado y no hay nadie que pueda reemplazarla.
@@ -44,7 +46,7 @@ El diseño deliberado importa porque la erosión no es inevitable —es el resul
 
 El equivalente en arquitectura sería introducir en los planes de estudio y en la práctica profesional temprana requisitos de trabajo sin asistencia generativa en fases específicas del proyecto —no como ejercicio nostálgico de dibujo a mano sino como desarrollo deliberado del criterio espacial que las herramientas requieren para ser usadas con juicio. No prohibir las herramientas —usarlas después de que el criterio esté suficientemente desarrollado para evaluarlas.
 
-El equivalente en los sistemas de salud sería diseñar los programas de residencia de forma que la exposición a sistemas de IA diagnóstica esté secuenciada con el desarrollo previo de competencia diagnóstica independiente —y que los casos en que el sistema falla o produce resutado ambiguo sean objeto de atención específica, no de descarte eficiente.
+El equivalente en los sistemas de salud sería diseñar los programas de residencia de forma que la exposición a sistemas de IA diagnóstica esté secuenciada con el desarrollo previo de competencia diagnóstica independiente —y que los casos en que el sistema falla o produce resultado ambiguo sean objeto de atención específica, no de descarte eficiente.
 
 En todos los casos, la condición es la misma: **la preservación del juicio humano no ocurre por defecto en presencia de herramientas que lo hacen prescindible a corto plazo. Requiere diseño activo, disposición a aceptar ineficiencia a corto plazo por robustez a largo plazo, y una cultura profesional que valore el criterio propio como condición de la colaboración genuina y no como obstáculo a la eficiencia.**
 

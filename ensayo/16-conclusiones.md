@@ -2,6 +2,8 @@
 
 # Conclusiones
 
+> **English summary.** *The conclusions condense the argument into eleven propositions, from 'symbiosis is not an ideal but a structural necessity' to 'the process generates knowledge that the prior plan did not contain'. Together they describe what each party contributes, when collaboration degrades, why training comes first, and what is asked of institutions.*
+
 *Colaboración y Expansión frente a la Sustitución y Contracción*
 
 ## I. La simbiosis no es un ideal, es una necesidad estructural
@@ -34,7 +36,7 @@ La simbiosis requiere humanos que tengan algo que decir con la IA, no solo que s
 
 ## VIII. La simbiosis requiere que el proceso sea trazable y la autoría reconocible
 
-La colaboración sin trazabilidad producen resultados sin responsabilidad. Para que la cocreación sea reconocida como tal —económica, legal y culturalmente— el proceso debe poder auditarse: qué aportó cada parte, en qué momento, con qué criterio. Esto no es burocracia —es la condición para que el valor humano en la colaboración sea visible y por tanto protegible. Sin trazabilidad, la IA se lleva el crédito por defecto porque su contribución es siempre más rápida y legible que la del juicio humano.
+La colaboración sin trazabilidad produce resultados sin responsabilidad. Para que la cocreación sea reconocida como tal —económica, legal y culturalmente— el proceso debe poder auditarse: qué aportó cada parte, en qué momento, con qué criterio. Esto no es burocracia —es la condición para que el valor humano en la colaboración sea visible y por tanto protegible. Sin trazabilidad, la IA se lleva el crédito por defecto porque su contribución es siempre más rápida y legible que la del juicio humano.
 
 ## IX. Las instituciones deben regular usos, no tecnologías
 

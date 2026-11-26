@@ -2,6 +2,8 @@
 
 # Prólogo — Un jueves cualquiera
 
+> **English summary.** *The prologue reads the news of a single day, 19 March 2026, as one system rather than a list of separate events: banks betting against the private credit market they built, robotaxi deals, export-control arrests, delivery workers paid to train their replacements, and AI investment that has not yet shown up in growth. Earlier technological revolutions caused decades of social harm before institutions responded. This time the interval is compressed, and the essay sets out to show that it can and should be shortened.*
+
 A mediados del mes de marzo llevábamos semanas viviendo en un panorama bélico. El 28 de febrero de 2026, Estados Unidos e Israel lanzaron operaciones militares coordinadas contra Irán en lo que el Pentágono denominó *Operación Epic Fury.*
 
 No fue una sorpresa estratégica para quien había seguido la acumulación de tensión durante años: la carrera nuclear iraní, el debilitamiento progresivo de los mecanismos de disuasión, la reconfiguración de alianzas en Oriente Medio, el delicado equilibrio entre los EEUU y China fuertemente dependiente del consumo energético. Estamos ante una reconfiguración del orden geopolítico global que lleva décadas en gestación y que en 2026 ha alcanzado una velocidad que las instituciones existentes no están equipadas para procesar.
@@ -30,7 +32,7 @@ Este ensayo parte de la convicción de que ese intervalo todavía puede y debe a
 
 <a id="nota-ii"></a>**ii.** Rivian Automotive e Uber Technologies (19 de marzo de 2026). "Uber and Rivian Partner to Deploy up to 50,000 Fully Autonomous Robotaxis". Nota de prensa conjunta. Cobertura en Reuters, CNBC y Bloomberg del 19 de marzo de 2026.
 
-<a id="nota-iii"></a>**iii.** Hatzius, J. (febrero de 2026). Entrevista con el Atlantic Council. Nota: Hatzius no afirmó que la IA no aporte valor económico, sino que el impacto en el PIB agregado no se ha materializado aún, en paralelo a lo que ocurrió con la electrificación (véase nota 17).
+<a id="nota-iii"></a>**iii.** Hatzius, J. (febrero de 2026). Entrevista con el Atlantic Council. Nota: Hatzius no afirmó que la IA no aporte valor económico, sino que el impacto en el PIB agregado no se ha materializado aún, en paralelo a lo que ocurrió con la electrificación (véase nota xvii).
 
 ---
 

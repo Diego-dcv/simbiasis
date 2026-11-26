@@ -2,6 +2,8 @@
 
 # Capítulo 14 — La formación como consecuencia
 
+> **English summary.** *If collaboration depends on judgement, training follows as a consequence. The chapter argues that sequence matters more than content: judgement first, tools afterwards. AI tools should enter training neither 'never' nor 'as early as possible', but when the student has enough judgement to evaluate them. Responsibility for preserving the conditions in which judgement develops falls, in the end, on those who teach.*
+
 Todo lo argumentado en los capítulos anteriores de esta parte converge en una pregunta que no puede eludirse: ¿qué tipo de formación produce las personas capaces de colaboración genuina? No qué herramientas enseñar ni qué plataformas dominar —eso cambia con cada ciclo tecnológico y cualquier respuesta específica quedará obsoleta antes de que los estudiantes de hoy terminen su vida profesional. La pregunta más profunda y más duradera es qué capacidades desarrollar para que la relación con cualquier herramienta futura sea de colaboración y no de dependencia.
 
 La respuesta que emerge del método propuesto en el capítulo anterior tiene una estructura contraintuitiva desde la perspectiva de los sistemas formativos actuales, que tienden a incorporar las herramientas más recientes lo antes posible como señal de modernización curricular. Esa tendencia, bien intencionada, puede producir exactamente el resultado contrario al que pretende.

@@ -12,7 +12,7 @@ Las cien notas del ensayo, agrupadas por el capítulo donde se citan. Cada capí
 
 **ii.** Rivian Automotive e Uber Technologies (19 de marzo de 2026). "Uber and Rivian Partner to Deploy up to 50,000 Fully Autonomous Robotaxis". Nota de prensa conjunta. Cobertura en Reuters, CNBC y Bloomberg del 19 de marzo de 2026.
 
-**iii.** Hatzius, J. (febrero de 2026). Entrevista con el Atlantic Council. Nota: Hatzius no afirmó que la IA no aporte valor económico, sino que el impacto en el PIB agregado no se ha materializado aún, en paralelo a lo que ocurrió con la electrificación (véase nota 17).
+**iii.** Hatzius, J. (febrero de 2026). Entrevista con el Atlantic Council. Nota: Hatzius no afirmó que la IA no aporte valor económico, sino que el impacto en el PIB agregado no se ha materializado aún, en paralelo a lo que ocurrió con la electrificación (véase nota xvii).
 
 ## [Capítulo 1 — La revolución que no sabemos nombrar](01-la-revolucion-que-no-sabemos-nombrar.md)
 
