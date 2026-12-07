@@ -24,7 +24,7 @@ Lo que ninguna de las dos partes contenía antes del diálogo incluye la síntes
 
 ## Sobre las referencias
 
-Las referencias bibliográficas incluidas en este ensayo han sido seleccionadas con el criterio de máxima relevancia para cada argumento. En los casos donde una referencia no ha podido verificarse con la seguridad suficiente, se ha incluido una nota de verificación explícita. Esas notas deben resolverse antes de la publicación final: o confirmando la referencia exacta o sustituyéndola por una equivalente verificada. Las referencias a fuentes periodísticas del 19 de marzo de 2026 —verificadas en el proceso de construcción del ensayo mediante búsqueda en tiempo real— están datadas y enlazadas. Su valor en el ensayo no es el de fuentes académicas sino el de evidencia empírica del momento histórico que el prólogo describe.
+Las referencias de este ensayo se revisaron una por una en noviembre de 2026. Las que no pudieron comprobarse se eliminaron y las notas se renumeraron. Las fuentes periodísticas del 19 de marzo de 2026 están datadas y enlazadas: su valor no es el de fuentes académicas, sino el de evidencia del momento que describe el prólogo.
 
 Las referencias a fuentes que citan argumentos para refutarlos —señaladas explícitamente en las notas de cada capítulo— no implican el respaldo de las posiciones citadas sino uso honesto de las formulaciones más rigurosas disponibles del argumento contrario.
 
