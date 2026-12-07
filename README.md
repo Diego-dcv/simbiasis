@@ -30,7 +30,7 @@ Este ensayo admite al menos tres maneras de leerse.
 
 ### Cómo leerlo
 
-Cada capítulo es un fichero independiente, con sus notas al final y enlaces al capítulo anterior y al siguiente. Si dispones de poco tiempo, empieza por las [Conclusiones](ensayo/16-conclusiones.md): once proposiciones que resumen el argumento.
+Cada capítulo es un fichero independiente, con sus notas al final y enlaces al capítulo anterior y al siguiente. Las [Conclusiones](ensayo/16-conclusiones.md) son once proposiciones que resumen el argumento.
 
 Cada capítulo empieza con un resumen breve en inglés. Es una ayuda de lectura añadida en noviembre de 2026 y no forma parte del ensayo original.
 
