@@ -1,5 +1,15 @@
 [← Índice](../README.md)
 
+## Antes de empezar
+
+Este ensayo admite al menos tres maneras de leerse.
+
+**Lectura completa.** Empiece por el prólogo, *Un jueves cualquiera*, y siga el índice hasta *Metodología y autoría*. Es el recorrido que va de las noticias del 19 de marzo a la pregunta por cómo trabajar juntos, y termina contando cómo se escribió el propio ensayo.
+
+**Lectura breve.** Empiece por el capítulo 8, *La ausencia que señala el camino*. Salte al 11, *El argumento de la reposición*, y siga con el 12 y el 13, dedicados a la expansión y al método. Termine en las Conclusiones.
+
+**Lectura al azar.** Elija un número del 1 al 15, o deje que lo decida el azar. Lea ese capítulo y continúe por el que le sugiera la pregunta que le haya quedado abierta. Si la curiosidad le lleva hacia atrás, siga por ahí. Las Conclusiones también pueden leerse a mitad de camino.
+
 # Prólogo — Un jueves cualquiera
 
 > **English summary.** *The prologue reads the news of a single day, 19 March 2026, as one system rather than a list of separate events: banks betting against the private credit market they built, robotaxi deals, export-control arrests, delivery workers paid to train their replacements, and AI investment that has not yet shown up in growth. Earlier technological revolutions caused decades of social harm before institutions responded. This time the interval is compressed, and the essay sets out to show that it can and should be shortened.*
