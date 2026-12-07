@@ -1,1 +1,1 @@
-Licencia: Creative Commons Atribución 4.0 Internacional (CC BY 4.0). Puede compartir y adaptar este ensayo en cualquier medio, siempre que cite a su autor, Diego María Carreño Vicente (Diego_dcv), y enlace la licencia. Texto legal completo: https://creativecommons.org/licenses/by/4.0/legalcode.es
+Licencia: Creative Commons Atribución 4.0 Internacional (CC BY 4.0). Puede compartir y adaptar este ensayo en cualquier medio, siempre que cite a su autor, Diego-dcv, y enlace la licencia. Texto legal completo: https://creativecommons.org/licenses/by/4.0/legalcode.es
