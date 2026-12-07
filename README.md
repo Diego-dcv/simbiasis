@@ -6,6 +6,8 @@
 
 Diego_dcv · Marzo de 2026
 
+DOI: [10.5281/zenodo.24945745](https://doi.org/10.5281/zenodo.24945745)
+
 [Español](#español) · [English](#english)
 
 ---
