@@ -4,6 +4,8 @@
 
 > **English summary.** *The replenishment argument concerns a slow harm that the usual metrics miss: the erosion of a society's capacity to produce people who know how to do what matters most. The chapter describes the mechanism, starting from commercial aviation, and follows it in medicine and architecture. Preserving human judgement does not happen by default when tools make it dispensable in the short term; it has to be designed, at the cost of some short-term inefficiency.*
 
+> **Nota para la lectura breve.** Si ha llegado aquí desde el capítulo 8, ha saltado los capítulos 9 y 10. Este capítulo se entiende por sí solo. Si quiere ver en qué datos se apoya, el capítulo 10 es la base.
+
 Hay una forma de daño que las métricas habituales de impacto tecnológico no capturan y que por eso tiende a ignorarse hasta que es demasiado tarde para revertirlo. No es el desempleo inmediato ni la pérdida de ingresos a corto plazo —que son visibles, medibles y políticamente movilizadores. Es algo más lento y más profundo: la erosión progresiva de la capacidad de una sociedad para producir las personas que saben hacer lo que más importa.
 
 Ese proceso tiene un nombre técnico en teoría de sistemas: erosión de competencia base. Y sus ejemplos históricos son perturbadores precisamente porque el daño no se manifiesta en el momento en que se produce sino décadas después, cuando la última generación portadora del conocimiento erosionado se ha jubilado y no hay nadie que pueda reemplazarla.
