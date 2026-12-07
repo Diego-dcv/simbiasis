@@ -18,6 +18,16 @@ Un ensayo sobre cómo deben trabajar juntas las personas y la inteligencia artif
 
 El texto se construyó en conversación entre Diego_dcv y Claude, sistema de inteligencia artificial de Anthropic, a partir del 19 de marzo de 2026. La dirección del argumento, el juicio crítico y la responsabilidad final son del autor humano. El reparto de la autoría se explica en [Metodología y autoría](ensayo/17-metodologia-y-autoria.md).
 
+### Antes de empezar
+
+Este ensayo admite al menos tres maneras de leerse.
+
+**Lectura completa.** Empiece por el prólogo, *Un jueves cualquiera*, y siga el índice hasta *Metodología y autoría*. Es el recorrido que va de las noticias del 19 de marzo a la pregunta por cómo trabajar juntos, y termina contando cómo se escribió el propio ensayo.
+
+**Lectura breve.** Empiece por el capítulo 8, *La ausencia que señala el camino*. Salte al 11, *El argumento de la reposición*, y siga con el 12 y el 13, dedicados a la expansión y al método. Termine en las Conclusiones.
+
+**Lectura al azar.** Elija un número del 1 al 15, o deje que lo decida el azar. Lea ese capítulo y continúe por el que le sugiera la pregunta que le haya quedado abierta. Si la curiosidad le lleva hacia atrás, siga por ahí. Las Conclusiones también pueden leerse a mitad de camino.
+
 ### Cómo leerlo
 
 Cada capítulo es un fichero independiente, con sus notas al final y enlaces al capítulo anterior y al siguiente. Si dispones de poco tiempo, empieza por las [Conclusiones](ensayo/16-conclusiones.md): once proposiciones que resumen el argumento.
@@ -93,6 +103,16 @@ The essay reads the present moment against earlier technological revolutions, re
 9. Institutions should regulate uses, not technologies.
 10. Starting the debate in time is worth more than a perfect answer that arrives late.
 11. The process generates knowledge that the prior plan did not contain.
+
+### Before you start
+
+The essay can be read in at least three ways. The text is in Spanish only for now.
+
+**Full reading.** Start with the prologue, *An ordinary Thursday*, and follow the contents through to *Methodology and authorship*. It runs from the news of 19 March to the question of how to work together, and ends by telling how the essay itself was written.
+
+**Short reading.** Start with Chapter 8, *The absence that points the way*. Jump to Chapter 11, *The replenishment argument*, then Chapters 12 and 13, on expansion and the method. Finish with the Conclusions.
+
+**Random reading.** Pick a number from 1 to 15, or let chance choose. Read that chapter, then continue with whichever one the open question points you to. If curiosity pulls you backwards, follow it. The Conclusions can also be read midway.
 
 ### Contents
 
