@@ -76,7 +76,7 @@ Cada capítulo empieza con un resumen breve en inglés. Es una ayuda de lectura 
 
 ### Estado
 
-Borrador en revisión. El ensayo se presenta como un inicio, no como una conclusión: sus hipótesis piden validación empírica y sus propuestas están abiertas a discusión, corrección o refutación.
+Versión de diciembre de 2026. El ensayo se presenta como un inicio, no como una conclusión: sus hipótesis piden validación empírica y sus propuestas están abiertas a discusión, corrección o refutación.
 
 ---
 
@@ -158,4 +158,4 @@ The full text is available in Spanish only for now. Each chapter opens with a sh
 
 ### Status
 
-Draft under review. The essay presents itself as a beginning, not a conclusion: its hypotheses call for empirical validation and its proposals are open to discussion, correction or refutation.
+December 2026 version. The essay presents itself as a beginning, not a conclusion: its hypotheses call for empirical validation and its proposals are open to discussion, correction or refutation.
